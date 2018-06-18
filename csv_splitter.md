@@ -1,7 +1,7 @@
 Functions:
 
-split(action, delimiter=',', row_limit=10000, 
-    output_name_template='output_%s.csv', output_path='.', keep_headers=True):
+`split(action, delimiter=',', row_limit=10000, `
+    `output_name_template='output_%s.csv', output_path='.', keep_headers=True):`
     """
     Splits a CSV file into multiple pieces.
     
